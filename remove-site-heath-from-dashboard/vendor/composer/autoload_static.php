@@ -4,26 +4,26 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit0e90421872506cdfc78c8d4afdeb4eb4
+class ComposerStaticInita253f4754f76b53181656a1e926f7969
 {
     public static $prefixLengthsPsr4 = array (
-        'F' => 
+        'F' =>
         array (
             'Fullworks_Free_Plugin_Lib\\' => 26,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Fullworks_Free_Plugin_Lib\\' => 
+        'Fullworks_Free_Plugin_Lib\\' =>
         array (
             0 => __DIR__ . '/..' . '/alanef/free_plugin_lib/src',
         ),
     );
 
     public static $prefixesPsr0 = array (
-        'C' => 
+        'C' =>
         array (
-            'Composer\\Installers\\' => 
+            'Composer\\Installers\\' =>
             array (
                 0 => __DIR__ . '/..' . '/composer/installers/src',
             ),
@@ -37,10 +37,10 @@ class ComposerStaticInit0e90421872506cdfc78c8d4afdeb4eb4
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit0e90421872506cdfc78c8d4afdeb4eb4::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit0e90421872506cdfc78c8d4afdeb4eb4::$prefixDirsPsr4;
-            $loader->prefixesPsr0 = ComposerStaticInit0e90421872506cdfc78c8d4afdeb4eb4::$prefixesPsr0;
-            $loader->classMap = ComposerStaticInit0e90421872506cdfc78c8d4afdeb4eb4::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInita253f4754f76b53181656a1e926f7969::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInita253f4754f76b53181656a1e926f7969::$prefixDirsPsr4;
+            $loader->prefixesPsr0 = ComposerStaticInita253f4754f76b53181656a1e926f7969::$prefixesPsr0;
+            $loader->classMap = ComposerStaticInita253f4754f76b53181656a1e926f7969::$classMap;
 
         }, null, ClassLoader::class);
     }

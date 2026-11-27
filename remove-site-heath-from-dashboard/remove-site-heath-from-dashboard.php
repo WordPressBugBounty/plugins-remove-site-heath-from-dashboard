@@ -4,10 +4,10 @@
  * Plugin Name:       Remove Site Health From Dashboard
  * Plugin URI:        https://fullworks.net/products/remove-site-heath-from-dashboard/
  * Description:       Remove the Site Heath widget from the Dashboard
- * Version:           1.1.2
+ * Version:           1.2.0
  * Author:            Fullworks
  * Requires at least: 5.3
- * Requires PHP: 5.6
+ * Requires PHP: 7.4
  * Author URI:        https://fullworks.net
  * License:           GPL-3.0+
  * License URI:       http://www.gnu.org/licenses/gpl-3.0.txt

@@ -2,8 +2,9 @@
 Contributors: Fullworks
 Donate link: https://ko-fi.com/wpalan
 Tags:  dashboard widget, site health, sitehealth
-Tested up to: 6.7
-Stable tag: 1.1.2
+Tested up to: 7.1
+Stable tag: 1.2.0
+Type: free
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -37,6 +38,10 @@ No! It is light weight.  But you can set a constant in wp-config.php to remove t
 `define('RSHFD_REMOVE_SITE_HEALTH_FROM_TOOLS', true);`
 
 
+
+= How can I report security bugs? =
+
+You can report security bugs through the Patchstack Vulnerability Disclosure Program. The Patchstack team help validate, triage and handle any security vulnerabilities. [Report a security vulnerability.](https://patchstack.com/database/vdp/9e5fbd21-8b1f-493e-997d-299aadcf8796)
 
 == Changelog ==
 = 1.1.2 =
